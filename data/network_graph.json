@@ -1,0 +1,809 @@
+{
+  "nodes": [
+    {
+      "id": "S001",
+      "name": "火车站",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 40.1542,
+      "longitude": 116.4074,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S002",
+      "name": "文化宫",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.933589262614625,
+      "longitude": 116.44785084971876,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S003",
+      "name": "人民广场",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线"
+      ],
+      "latitude": 40.00268077530122,
+      "longitude": 116.42476481776669,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S004",
+      "name": "市政府",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.95175282581476,
+      "longitude": 116.39194915028123,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S005",
+      "name": "科技园",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线"
+      ],
+      "latitude": 40.01026601717798,
+      "longitude": 116.30133398282202,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S006",
+      "name": "大学城",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.3574,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S007",
+      "name": "商业中心",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线"
+      ],
+      "latitude": 39.81759745962156,
+      "longitude": 116.3574,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S008",
+      "name": "体育馆",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.85664717418525,
+      "longitude": 116.39194915028123,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S009",
+      "name": "医院",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.85664717418525,
+      "longitude": 116.42285084971874,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S010",
+      "name": "机场",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.87481073738538,
+      "longitude": 116.44785084971876,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S011",
+      "name": "北站",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.5074,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S012",
+      "name": "东大街",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.1574,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S013",
+      "name": "世纪公园",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线"
+      ],
+      "latitude": 39.81742325217649,
+      "longitude": 116.22720622641953,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S014",
+      "name": "图书馆",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.93840201433257,
+      "longitude": 116.3134307379214,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S015",
+      "name": "博物馆",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线"
+      ],
+      "latitude": 39.7542,
+      "longitude": 116.4074,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S016",
+      "name": "动物园",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.805719224698784,
+      "longitude": 116.42476481776669,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S017",
+      "name": "南站",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.83992123903135,
+      "longitude": 116.48400444431188,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S018",
+      "name": "西站",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.6542,
+      "longitude": 116.4074,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S019",
+      "name": "工厂区",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 40.01026601717798,
+      "longitude": 116.51346601717798,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S020",
+      "name": "中环路",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": true,
+      "transfer_lines": [
+        "3号线"
+      ],
+      "latitude": 40.09918558243637,
+      "longitude": 116.36289581320874,
+      "design_capacity": 1500,
+      "platform_count": 4
+    },
+    {
+      "id": "S021",
+      "name": "软件园",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.2574,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S022",
+      "name": "金融街",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.79813398282202,
+      "longitude": 116.30133398282202,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S023",
+      "name": "东站",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.79813398282202,
+      "longitude": 116.51346601717798,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S024",
+      "name": "开发区",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.6074,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S025",
+      "name": "保税区",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 40.06056629649361,
+      "longitude": 116.53209796037174,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S026",
+      "name": "艺术中心",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.99097674782352,
+      "longitude": 116.22720622641953,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S027",
+      "name": "美食街",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.70921441756363,
+      "longitude": 116.36289581320874,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S028",
+      "name": "度假区",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.747833703506394,
+      "longitude": 116.53209796037174,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S029",
+      "name": "港口",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.9042,
+      "longitude": 116.6574,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S030",
+      "name": "客运站",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 40.08097669529664,
+      "longitude": 116.58417669529663,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S031",
+      "name": "老城区",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 40.08097669529664,
+      "longitude": 116.23062330470336,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S032",
+      "name": "新城区",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.727423304703365,
+      "longitude": 116.23062330470336,
+      "design_capacity": 1000,
+      "platform_count": 2
+    },
+    {
+      "id": "S033",
+      "name": "物流园",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "is_transfer": false,
+      "transfer_lines": [],
+      "latitude": 39.727423304703365,
+      "longitude": 116.58417669529663,
+      "design_capacity": 1000,
+      "platform_count": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "S001",
+      "target": "S002",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 1.9013418067371788,
+      "distance": 1.3799987211003475,
+      "capacity": 20000
+    },
+    {
+      "source": "S001",
+      "target": "S030",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 2.9314594076205616,
+      "distance": 1.9060440412923672,
+      "capacity": 20000
+    },
+    {
+      "source": "S001",
+      "target": "S031",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 1.657537905369613,
+      "distance": 1.0348489620257943,
+      "capacity": 20000
+    },
+    {
+      "source": "S002",
+      "target": "S003",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 2.303800897106684,
+      "distance": 1.704492021122692,
+      "capacity": 20000
+    },
+    {
+      "source": "S003",
+      "target": "S004",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 2.915182092023083,
+      "distance": 1.7904672765237193,
+      "capacity": 20000
+    },
+    {
+      "source": "S003",
+      "target": "S012",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 1.7901021883592805,
+      "distance": 1.3665756135463605,
+      "capacity": 20000
+    },
+    {
+      "source": "S003",
+      "target": "S013",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 2.548162253137072,
+      "distance": 1.2810709126402968,
+      "capacity": 20000
+    },
+    {
+      "source": "S004",
+      "target": "S005",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 1.8899701029293023,
+      "distance": 1.3070142607078756,
+      "capacity": 20000
+    },
+    {
+      "source": "S005",
+      "target": "S006",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 2.60733848037272,
+      "distance": 1.785097291375033,
+      "capacity": 20000
+    },
+    {
+      "source": "S005",
+      "target": "S020",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 2.28864254791487,
+      "distance": 1.18113925319743,
+      "capacity": 20000
+    },
+    {
+      "source": "S005",
+      "target": "S021",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 2.2783926723773607,
+      "distance": 1.6135922726150174,
+      "capacity": 20000
+    },
+    {
+      "source": "S006",
+      "target": "S007",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 2.385010299733328,
+      "distance": 1.2115168172717945,
+      "capacity": 20000
+    },
+    {
+      "source": "S007",
+      "target": "S008",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 1.7615548626535378,
+      "distance": 1.3847645458735145,
+      "capacity": 20000
+    },
+    {
+      "source": "S007",
+      "target": "S015",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 2.907706826798975,
+      "distance": 1.107020466719093,
+      "capacity": 20000
+    },
+    {
+      "source": "S007",
+      "target": "S016",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 2.776474686997662,
+      "distance": 1.0436786436357006,
+      "capacity": 20000
+    },
+    {
+      "source": "S008",
+      "target": "S009",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 1.586924160983937,
+      "distance": 1.4293402737393026,
+      "capacity": 20000
+    },
+    {
+      "source": "S009",
+      "target": "S010",
+      "line_id": "1号线",
+      "line_name": "1号线",
+      "travel_time": 2.202708159830202,
+      "distance": 1.810981985601413,
+      "capacity": 20000
+    },
+    {
+      "source": "S011",
+      "target": "S012",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 1.915849429842216,
+      "distance": 1.9313666329772567,
+      "capacity": 20000
+    },
+    {
+      "source": "S012",
+      "target": "S031",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 2.8478663998341975,
+      "distance": 1.964339759047216,
+      "capacity": 20000
+    },
+    {
+      "source": "S012",
+      "target": "S032",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 1.7011539883704678,
+      "distance": 1.0498429948382595,
+      "capacity": 20000
+    },
+    {
+      "source": "S013",
+      "target": "S014",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 2.1181289122311435,
+      "distance": 1.3683743077666373,
+      "capacity": 20000
+    },
+    {
+      "source": "S013",
+      "target": "S026",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 2.6285215712722843,
+      "distance": 1.0653556517152691,
+      "capacity": 20000
+    },
+    {
+      "source": "S013",
+      "target": "S027",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 2.7274137305737716,
+      "distance": 1.5488838876109283,
+      "capacity": 20000
+    },
+    {
+      "source": "S014",
+      "target": "S015",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 1.5535345166947927,
+      "distance": 1.4385705855928803,
+      "capacity": 20000
+    },
+    {
+      "source": "S015",
+      "target": "S022",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 2.785321493285915,
+      "distance": 1.9303181057695216,
+      "capacity": 20000
+    },
+    {
+      "source": "S015",
+      "target": "S023",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 1.8657774829053848,
+      "distance": 1.0074601244257078,
+      "capacity": 20000
+    },
+    {
+      "source": "S016",
+      "target": "S017",
+      "line_id": "2号线",
+      "line_name": "2号线",
+      "travel_time": 2.9241517615396084,
+      "distance": 0.8403044320598589,
+      "capacity": 20000
+    },
+    {
+      "source": "S018",
+      "target": "S019",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 2.4206429319018365,
+      "distance": 1.3695667161580372,
+      "capacity": 20000
+    },
+    {
+      "source": "S018",
+      "target": "S032",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 1.5289326256786957,
+      "distance": 1.0709352031175978,
+      "capacity": 20000
+    },
+    {
+      "source": "S018",
+      "target": "S033",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 2.31573743099442,
+      "distance": 1.1404435162215587,
+      "capacity": 20000
+    },
+    {
+      "source": "S019",
+      "target": "S020",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 1.5925681335353965,
+      "distance": 1.7391534467043646,
+      "capacity": 20000
+    },
+    {
+      "source": "S020",
+      "target": "S025",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 2.6736600691268575,
+      "distance": 0.9634561650555428,
+      "capacity": 20000
+    },
+    {
+      "source": "S020",
+      "target": "S026",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 1.8799799063503615,
+      "distance": 0.8253381385717405,
+      "capacity": 20000
+    },
+    {
+      "source": "S021",
+      "target": "S022",
+      "line_id": "3号线",
+      "line_name": "3号线",
+      "travel_time": 1.9260944023435371,
+      "distance": 1.524066269900174,
+      "capacity": 20000
+    },
+    {
+      "source": "S024",
+      "target": "S025",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 1.607629519713702,
+      "distance": 1.3031547258808662,
+      "capacity": 20000
+    },
+    {
+      "source": "S027",
+      "target": "S028",
+      "line_id": "4号线",
+      "line_name": "4号线",
+      "travel_time": 2.265482605979906,
+      "distance": 1.569653365269981,
+      "capacity": 20000
+    },
+    {
+      "source": "S029",
+      "target": "S030",
+      "line_id": "5号线",
+      "line_name": "5号线",
+      "travel_time": 1.7665019950785246,
+      "distance": 1.359715267869909,
+      "capacity": 20000
+    }
+  ],
+  "lines": {
+    "1号线": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010"
+    ],
+    "2号线": [
+      "S011",
+      "S012",
+      "S003",
+      "S013",
+      "S014",
+      "S015",
+      "S007",
+      "S016",
+      "S017"
+    ],
+    "3号线": [
+      "S018",
+      "S019",
+      "S020",
+      "S005",
+      "S021",
+      "S022",
+      "S015",
+      "S023"
+    ],
+    "4号线": [
+      "S024",
+      "S025",
+      "S020",
+      "S026",
+      "S013",
+      "S027",
+      "S028"
+    ],
+    "5号线": [
+      "S029",
+      "S030",
+      "S001",
+      "S031",
+      "S012",
+      "S032",
+      "S018",
+      "S033"
+    ]
+  },
+  "transfer_stations": [
+    "S003",
+    "S005",
+    "S007",
+    "S013",
+    "S015",
+    "S020"
+  ]
+}

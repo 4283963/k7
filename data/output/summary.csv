@@ -1,0 +1,2 @@
+total_stations,avg_congestion,max_congestion,level_distribution,congested_stations
+33,0.2584761405058254,0.40369230769230774,"{'moderate': 30, 'normal': 3}",0
